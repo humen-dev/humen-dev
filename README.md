@@ -1,5 +1,7 @@
 # Hi, I'm Humen Tech 👋
 
+<img src="koi/koi.gif" width="256" alt="My koi" />
+
 I'm a Python-focused developer building backend applications and growing through hands-on projects.
 
 ## About Me
