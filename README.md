@@ -16,7 +16,7 @@ spec-driven workflows and RAG.
 ## Now
 
 - Cross-project engineering role: working with a client's CTO and product team, writing ADRs from day one
-- Starting a RAG project — it will land in [Lab](https://humen.dev/#lab) once the first version is public
+- Next: a RAG project, once I finish *AI Engineering* and my current courses — it will land in [Lab](https://humen.dev/#lab)
 - Going deeper into agentic engineering and system design
 
 ## Open source
