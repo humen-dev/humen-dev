@@ -25,7 +25,6 @@ spec-driven workflows and RAG.
 |---|---|
 | [**agent-plugins**](https://github.com/humen-dev/agent-plugins) | Claude Code plugin marketplace: my spec-driven development workflow (spec → plan → implement → verify agents, hook-enforced), codebase onboarding and research tools, plus curated Django skills. [Browse the catalog →](https://humen-dev.github.io/agent-plugins/) |
 | [**dev-best-practices**](https://github.com/humen-dev/dev-best-practices) | Engineering notes with trade-offs, not just steps: Django ORM, Celery, DRF, GitHub settings. [Read the notes →](https://humen-dev.github.io/dev-best-practices/) |
-| [**devops-workbook**](https://github.com/humen-dev/devops-workbook) | DevOps study notes: Terraform, Kubernetes, observability |
 
 ## Notes
 
